@@ -1,0 +1,9 @@
+{
+  "package": "tinyimg",
+  "functions": {
+    "tinyimg": "manual/tinyimg.html",
+    "tinyjpg": "manual/tinyimg.html",
+    "tiny_output": "manual/tinyimg.html",
+    "tinypng": "manual/tinyimg.html"
+  }
+}
