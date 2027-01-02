@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-<meta name="generator" content="litedown 1.0.27">
+<meta name="generator" content="litedown 1.1.2">
 <title>tinypng() Benchmarks</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/default.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/article.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/copy-button.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/heading-anchor.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/pages.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/site.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/tabsets.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/default.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/article.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/copy-button.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/heading-anchor.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/pages.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/site.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/tabsets.min.css">
 <meta name="function-index" content="../function-index.json">
 </head>
 <body>
@@ -20,9 +20,10 @@
 <a href="../manual.html">Manual</a>
 <a href="../news.html">News</a>
 <a href="../playground/">Playground</a>
-<span class="pagesjs-toggle"></span>
-<a href="https://github.com/yihui/tinyimg/edit/main/examples/benchmark-png.Rmd" title="Edit this page" class="edit-page"><img src="https://cdn.jsdelivr.net/npm/@primer/octicons@19/build/svg/pencil-24.svg" alt="Edit this page" class="no-invert" /></a>
-<a href="https://github.com/yihui/tinyimg/" title="GitHub repository"><img src="https://cdn.jsdelivr.net/npm/@primer/octicons@19/build/svg/mark-github-24.svg" alt="GitHub" class="no-invert" /></a></p></nav>
+<span class="site-tools">
+<a href="https://github.com/yihui/tinyimg/edit/main/examples/benchmark-png.Rmd" title="Edit this page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m3 21 4-1L21 6l-3-3L4 17zM14 7l3 3"/></svg></a>
+<a href="https://github.com/yihui/tinyimg/" title="GitHub repository"><svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.5 15.6v-2c-1.7.4-2.1-.6-2.1-.6-.3-.6-.7-.8-.7-.8-.5-.4 0-.4 0-.4.6 0 .9.6.9.6.5.8 1.3.6 1.9.4.1-.4.3-.7.4-.8C4.5 11.8 3 11.3 3 8.8c0-.7.3-1.3.7-1.8-.1-.4-.3-2 .1-3 0 0 .6-.2 1.8.7a6 6 0 0 1 4.8 0c1.2-1 1.8-.7 1.8-.7.4 1.2.2 2.6.1 3 .4.5.7 1.1.7 1.8 0 2.5-1.5 3-2.9 3.2.3.2.5.7.5 1.3v2.3A8 8 0 0 0 8 0"/></svg></a>
+</span></p></nav>
 <header class="frontmatter">
 <div class="title"><h1><code>tinypng()</code> Benchmarks</h1></div>
 
@@ -123,49 +124,49 @@ A complex 3D surface defined by the function sin(r)/r.</p>
 <td align="right">0</td>
 <td align="right">50.482</td>
 <td align="right">31.036</td>
-<td align="right">0.032</td>
+<td align="right">0.026</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">1</td>
 <td align="right">48.793</td>
 <td align="right">33.344</td>
-<td align="right">0.089</td>
+<td align="right">0.065</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">2</td>
 <td align="right">45.098</td>
 <td align="right">38.392</td>
-<td align="right">0.289</td>
+<td align="right">0.190</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">3</td>
 <td align="right">45.098</td>
 <td align="right">38.392</td>
-<td align="right">0.810</td>
+<td align="right">0.542</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">4</td>
 <td align="right">44.604</td>
 <td align="right">39.066</td>
-<td align="right">1.957</td>
+<td align="right">1.076</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">5</td>
 <td align="right">44.604</td>
 <td align="right">39.066</td>
-<td align="right">2.944</td>
+<td align="right">2.062</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">6</td>
 <td align="right">44.604</td>
 <td align="right">39.066</td>
-<td align="right">3.821</td>
+<td align="right">2.609</td>
 </tr>
 <tr>
 <td>boxplot</td>
@@ -179,49 +180,49 @@ A complex 3D surface defined by the function sin(r)/r.</p>
 <td align="right">0</td>
 <td align="right">11.137</td>
 <td align="right">44.571</td>
-<td align="right">0.024</td>
+<td align="right">0.025</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">1</td>
 <td align="right">10.918</td>
 <td align="right">45.660</td>
-<td align="right">0.050</td>
+<td align="right">0.047</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">2</td>
 <td align="right">10.648</td>
 <td align="right">47.001</td>
-<td align="right">0.129</td>
+<td align="right">0.112</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">3</td>
 <td align="right">10.515</td>
 <td align="right">47.667</td>
-<td align="right">0.484</td>
+<td align="right">0.360</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">4</td>
 <td align="right">10.160</td>
 <td align="right">49.431</td>
-<td align="right">0.995</td>
+<td align="right">0.773</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">5</td>
 <td align="right">10.160</td>
 <td align="right">49.431</td>
-<td align="right">2.047</td>
+<td align="right">1.477</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">6</td>
 <td align="right">10.160</td>
 <td align="right">49.431</td>
-<td align="right">2.596</td>
+<td align="right">1.915</td>
 </tr>
 <tr>
 <td>persp</td>
@@ -235,49 +236,49 @@ A complex 3D surface defined by the function sin(r)/r.</p>
 <td align="right">0</td>
 <td align="right">131.106</td>
 <td align="right">18.769</td>
-<td align="right">0.034</td>
+<td align="right">0.026</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">1</td>
 <td align="right">119.601</td>
 <td align="right">25.898</td>
-<td align="right">0.079</td>
+<td align="right">0.059</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">2</td>
 <td align="right">116.024</td>
 <td align="right">28.114</td>
-<td align="right">0.206</td>
+<td align="right">0.159</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">3</td>
 <td align="right">116.024</td>
 <td align="right">28.114</td>
-<td align="right">0.618</td>
+<td align="right">0.498</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">4</td>
 <td align="right">114.979</td>
 <td align="right">28.762</td>
-<td align="right">1.446</td>
+<td align="right">0.967</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">5</td>
 <td align="right">114.979</td>
 <td align="right">28.762</td>
-<td align="right">2.671</td>
+<td align="right">1.781</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">6</td>
 <td align="right">114.979</td>
 <td align="right">28.762</td>
-<td align="right">2.663</td>
+<td align="right">2.061</td>
 </tr>
 </tbody>
 </table>
@@ -321,147 +322,147 @@ A complex 3D surface defined by the function sin(r)/r.</p>
 <td align="right">0.0</td>
 <td align="right">45.098</td>
 <td align="right">38.392</td>
-<td align="right">0.210</td>
+<td align="right">0.185</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">1.0</td>
 <td align="right">19.691</td>
 <td align="right">73.100</td>
-<td align="right">0.609</td>
+<td align="right">0.418</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">2.3</td>
 <td align="right">19.691</td>
 <td align="right">73.100</td>
-<td align="right">0.531</td>
+<td align="right">0.417</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">6.0</td>
 <td align="right">19.691</td>
 <td align="right">73.100</td>
-<td align="right">0.588</td>
+<td align="right">0.413</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">16.0</td>
 <td align="right">14.825</td>
 <td align="right">79.747</td>
-<td align="right">0.935</td>
+<td align="right">0.744</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">32.0</td>
 <td align="right">9.612</td>
 <td align="right">86.869</td>
-<td align="right">0.733</td>
+<td align="right">0.602</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">64.0</td>
 <td align="right">6.969</td>
 <td align="right">90.480</td>
-<td align="right">0.642</td>
+<td align="right">0.496</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">0.0</td>
 <td align="right">10.648</td>
 <td align="right">47.001</td>
-<td align="right">0.112</td>
+<td align="right">0.106</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">1.0</td>
 <td align="right">5.521</td>
 <td align="right">72.519</td>
-<td align="right">0.702</td>
+<td align="right">0.535</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">2.3</td>
 <td align="right">4.799</td>
 <td align="right">76.115</td>
-<td align="right">0.753</td>
+<td align="right">0.510</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">6.0</td>
 <td align="right">4.416</td>
 <td align="right">78.021</td>
-<td align="right">0.694</td>
+<td align="right">0.469</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">16.0</td>
 <td align="right">2.888</td>
 <td align="right">85.627</td>
-<td align="right">0.480</td>
+<td align="right">0.324</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">32.0</td>
 <td align="right">1.939</td>
 <td align="right">90.347</td>
-<td align="right">0.394</td>
+<td align="right">0.288</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">64.0</td>
 <td align="right">1.939</td>
 <td align="right">90.347</td>
-<td align="right">0.381</td>
+<td align="right">0.279</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">0.0</td>
 <td align="right">116.024</td>
 <td align="right">28.114</td>
-<td align="right">0.190</td>
+<td align="right">0.151</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">1.0</td>
 <td align="right">60.147</td>
 <td align="right">62.734</td>
-<td align="right">0.608</td>
+<td align="right">0.388</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">2.3</td>
 <td align="right">44.403</td>
 <td align="right">72.489</td>
-<td align="right">0.977</td>
+<td align="right">0.648</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">6.0</td>
 <td align="right">37.182</td>
 <td align="right">76.963</td>
-<td align="right">1.043</td>
+<td align="right">0.621</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">16.0</td>
 <td align="right">14.924</td>
 <td align="right">90.754</td>
-<td align="right">0.842</td>
+<td align="right">0.387</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">32.0</td>
 <td align="right">5.915</td>
 <td align="right">96.335</td>
-<td align="right">0.575</td>
+<td align="right">0.351</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">64.0</td>
 <td align="right">5.915</td>
 <td align="right">96.335</td>
-<td align="right">0.728</td>
+<td align="right">0.340</td>
 </tr>
 </tbody>
 </table>
@@ -596,7 +597,7 @@ A complex 3D surface defined by the function sin(r)/r.</p>
 </li>
 </ul>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/tabsets.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/tabsets.min.js" defer></script>
 <h2 id="sec:visualization"><span class="section-number main-number">5</span> Visualization</h2>
 <p>Note that for the lossy optimization benchmarks, we first did the lossy optimization and then applied the default level of lossless optimization on top of it. The outcome is the combination of both optimizations.</p>
 <p>The dashed vertical line in the lossy optimization plots indicates the JND (<a href="https://en.wikipedia.org/wiki/Color_difference#CIE76">just noticeable difference</a>) threshold of 2.3.</p>
@@ -661,14 +662,14 @@ Absolute size reduction by lossy level.</p>
 </main>
 <footer><div class="flex-col">
 <p>Developed by <a href="https://yihui.org">Yihui Xie</a></p>
-<p>Site built with <a href="https://github.com/yihui/litedown">litedown</a> v1.0.27</p>
+<p>Site built with <a href="https://github.com/yihui/litedown">litedown</a> v1.1.2</p>
 </div></footer>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/sidenotes.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/toc-highlight.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/copy-button.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/heading-anchor.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/pages.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/nav-highlight.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/link-functions.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/sidenotes.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/toc-highlight.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/copy-button.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/heading-anchor.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/pages.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/nav-highlight.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/link-functions.min.js" defer></script>
 </body>
 </html>

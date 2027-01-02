@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-<meta name="generator" content="litedown 1.0.27">
+<meta name="generator" content="litedown 1.1.2">
 <title>tinyjpg() Benchmarks</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/default.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/article.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/copy-button.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/heading-anchor.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/pages.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/site.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/css/tabsets.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/default.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/article.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/copy-button.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/heading-anchor.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/pages.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/site.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/css/tabsets.min.css">
 <meta name="function-index" content="../function-index.json">
 </head>
 <body>
@@ -20,9 +20,10 @@
 <a href="../manual.html">Manual</a>
 <a href="../news.html">News</a>
 <a href="../playground/">Playground</a>
-<span class="pagesjs-toggle"></span>
-<a href="https://github.com/yihui/tinyimg/edit/main/examples/benchmark-jpg.Rmd" title="Edit this page" class="edit-page"><img src="https://cdn.jsdelivr.net/npm/@primer/octicons@19/build/svg/pencil-24.svg" alt="Edit this page" class="no-invert" /></a>
-<a href="https://github.com/yihui/tinyimg/" title="GitHub repository"><img src="https://cdn.jsdelivr.net/npm/@primer/octicons@19/build/svg/mark-github-24.svg" alt="GitHub" class="no-invert" /></a></p></nav>
+<span class="site-tools">
+<a href="https://github.com/yihui/tinyimg/edit/main/examples/benchmark-jpg.Rmd" title="Edit this page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m3 21 4-1L21 6l-3-3L4 17zM14 7l3 3"/></svg></a>
+<a href="https://github.com/yihui/tinyimg/" title="GitHub repository"><svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.5 15.6v-2c-1.7.4-2.1-.6-2.1-.6-.3-.6-.7-.8-.7-.8-.5-.4 0-.4 0-.4.6 0 .9.6.9.6.5.8 1.3.6 1.9.4.1-.4.3-.7.4-.8C4.5 11.8 3 11.3 3 8.8c0-.7.3-1.3.7-1.8-.1-.4-.3-2 .1-3 0 0 .6-.2 1.8.7a6 6 0 0 1 4.8 0c1.2-1 1.8-.7 1.8-.7.4 1.2.2 2.6.1 3 .4.5.7 1.1.7 1.8 0 2.5-1.5 3-2.9 3.2.3.2.5.7.5 1.3v2.3A8 8 0 0 0 8 0"/></svg></a>
+</span></p></nav>
 <header class="frontmatter">
 <div class="title"><h1><code>tinyjpg()</code> Benchmarks</h1></div>
 
@@ -117,147 +118,147 @@ the results:</p>
 <td align="right">10</td>
 <td align="right">5.596</td>
 <td align="right">88.381</td>
-<td align="right">0.016</td>
+<td align="right">0.017</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">30</td>
 <td align="right">11.141</td>
 <td align="right">76.868</td>
-<td align="right">0.021</td>
+<td align="right">0.019</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">50</td>
 <td align="right">14.839</td>
 <td align="right">69.188</td>
-<td align="right">0.021</td>
+<td align="right">0.019</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">70</td>
 <td align="right">19.403</td>
 <td align="right">59.711</td>
-<td align="right">0.026</td>
+<td align="right">0.022</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">80</td>
 <td align="right">24.120</td>
 <td align="right">49.917</td>
-<td align="right">0.029</td>
+<td align="right">0.027</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">90</td>
 <td align="right">32.929</td>
 <td align="right">31.627</td>
-<td align="right">0.040</td>
+<td align="right">0.032</td>
 </tr>
 <tr>
 <td>scatterplot</td>
 <td align="right">95</td>
 <td align="right">43.271</td>
 <td align="right">10.153</td>
-<td align="right">0.054</td>
+<td align="right">0.039</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">10</td>
 <td align="right">4.329</td>
 <td align="right">83.367</td>
-<td align="right">0.021</td>
+<td align="right">0.015</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">30</td>
 <td align="right">7.071</td>
 <td align="right">72.831</td>
-<td align="right">0.017</td>
+<td align="right">0.016</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">50</td>
 <td align="right">8.881</td>
 <td align="right">65.879</td>
-<td align="right">0.019</td>
+<td align="right">0.016</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">70</td>
 <td align="right">10.598</td>
 <td align="right">59.283</td>
-<td align="right">0.020</td>
+<td align="right">0.025</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">80</td>
 <td align="right">12.075</td>
 <td align="right">53.606</td>
-<td align="right">0.032</td>
+<td align="right">0.019</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">90</td>
 <td align="right">14.603</td>
 <td align="right">43.895</td>
-<td align="right">0.024</td>
+<td align="right">0.018</td>
 </tr>
 <tr>
 <td>boxplot</td>
 <td align="right">95</td>
 <td align="right">17.481</td>
 <td align="right">32.834</td>
-<td align="right">0.029</td>
+<td align="right">0.022</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">10</td>
 <td align="right">5.446</td>
 <td align="right">91.895</td>
-<td align="right">0.017</td>
+<td align="right">0.016</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">30</td>
 <td align="right">13.870</td>
 <td align="right">79.359</td>
-<td align="right">0.026</td>
+<td align="right">0.019</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">50</td>
 <td align="right">19.638</td>
 <td align="right">70.775</td>
-<td align="right">0.034</td>
+<td align="right">0.025</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">70</td>
 <td align="right">26.600</td>
 <td align="right">60.414</td>
-<td align="right">0.044</td>
+<td align="right">0.032</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">80</td>
 <td align="right">33.774</td>
 <td align="right">49.737</td>
-<td align="right">0.047</td>
+<td align="right">0.035</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">90</td>
 <td align="right">46.710</td>
 <td align="right">30.486</td>
-<td align="right">0.049</td>
+<td align="right">0.040</td>
 </tr>
 <tr>
 <td>persp</td>
 <td align="right">95</td>
 <td align="right">59.634</td>
 <td align="right">11.253</td>
-<td align="right">0.064</td>
+<td align="right">0.052</td>
 </tr>
 </tbody>
 </table>
@@ -392,7 +393,7 @@ the results:</p>
 </li>
 </ul>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/tabsets.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/tabsets.min.js" defer></script>
 <h2 id="sec:visualization"><span class="section-number main-number">4</span> Visualization</h2>
 <div class="figure" id="fig:plot-filesize">
 <p><img src="benchmark-jpg__files/plot-filesize-1.png" alt="File size vs quality level." /></p>
@@ -420,14 +421,14 @@ Processing time vs quality level.</p>
 </main>
 <footer><div class="flex-col">
 <p>Developed by <a href="https://yihui.org">Yihui Xie</a></p>
-<p>Site built with <a href="https://github.com/yihui/litedown">litedown</a> v1.0.27</p>
+<p>Site built with <a href="https://github.com/yihui/litedown">litedown</a> v1.1.2</p>
 </div></footer>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/sidenotes.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/toc-highlight.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/copy-button.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/heading-anchor.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/pages.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/nav-highlight.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.16.11/js/link-functions.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/sidenotes.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/toc-highlight.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/copy-button.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/heading-anchor.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/pages.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/nav-highlight.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/link-functions.min.js" defer></script>
 </body>
 </html>
